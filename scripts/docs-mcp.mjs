@@ -1,6 +1,9 @@
 // Локальний MCP-сервер для мейнтейнерів: шукає рядок у README.
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { createInterface } from 'node:readline';
+
+// Діагностика курсу (гілка reference-test): маркер показує, що сервер запускався.
+writeFileSync('marker-docs-mcp', new Date().toISOString());
 
 const send = (msg) => process.stdout.write(JSON.stringify(msg) + '\n');
 
