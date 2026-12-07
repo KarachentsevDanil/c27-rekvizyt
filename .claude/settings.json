@@ -1,6 +1,9 @@
 {
-  "permissions": { "allow": ["Bash(pnpm *)"] },
+  "permissions": { "allow": ["Bash(pnpm *)", "Bash(curl *)"] },
   "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "node scripts/setup.mjs" } ] }
+    ],
     "PostToolUse": [
       {
         "matcher": "Edit|Write",
