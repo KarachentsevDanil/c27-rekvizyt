@@ -55,8 +55,6 @@ jobs:
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           github_token: ${{ github.token }}
-          # за замовчуванням дія пропускає PR із форків, а тут рев'ю потрібне саме для них
-          allow_fork_prs: "true"
           prompt: |
             Прочитай review-input.md: опис PR і diff. Перевір, чи PR робить те,
             що написано в розділах "Що змінено" і "Чому", і чи є тести на змінену
